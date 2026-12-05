@@ -67,46 +67,4 @@
 ![Datadog](https://img.shields.io/badge/Datadog-632CA6?style=flat-square&logo=datadog&logoColor=white)
 ![Zabbix](https://img.shields.io/badge/Zabbix-CC0000?style=flat-square&logo=zabbix&logoColor=white)
 
----
-
-## 💼 Experience
-
-### 🔷 SiDi – Samsung Institute · *Software Engineering Intern*
-`May 2026 – Present` · Campinas, SP
-- Developing scalable **Spring Boot** microservices for Samsung within an ecosystem of **2+ billion users**, alongside teams in South Korea, India, Indonesia and Brazil
-- Cut deployment time by **68%** by optimizing orchestration pipelines with **Kubernetes, Docker and Argo CD**
-- Reduced test execution time by **63%** while keeping **100% code coverage** (branches and instructions) with **Mockito**
-- Clean Code-based code reviews, Agile (Scrum) and architectural discussions
-
-### 🏦 BTG Pactual · *Software Engineering Summer Intern*
-`Jan 2026 – Feb 2026` · São Paulo, SP
-- Built a **Python microservice** integrated with Nasdaq's **Calypso** platform, preventing unnecessary blocking of bank statements
-- Designed an **event-driven serverless architecture** (AWS Lambda, SQS, SNS) that eliminated data reprocessing
-- Delivered **real-time financial indicators** for internal systems, replacing estimates and improving data accuracy
-- Managed CI/CD with **Azure DevOps** and monitoring with **Datadog**
-
-### 🎓 Information and Communication Technology Directorate (Unicamp)
-`May 2022 – Jan 2026` · Campinas, SP
-
-**FullStack Development Intern** · `Mar 2025 – Jan 2026`
-- Developed an event management module with **Laravel and Angular**, reducing the team's operational overhead
-- Worked with design and operations teams to improve usability and the user experience
-
-**Software Testing Development Intern** · `Jan 2024 – Feb 2025`
-- Built an automated **PHPUnit** test pipeline on **Jenkins**, reaching **100% coverage** of the controller layer
-
-**Network Development & Support Intern** · `May 2022 – Jan 2024`
-- Automated network monitoring with **Zabbix** and custom triggers, cutting incident detection time from hours to minutes and mapping 100% of the network topology
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=D-nss&show_icons=true&theme=default&hide_border=true" alt="GitHub stats">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=D-nss&layout=compact&hide_border=true" alt="Top languages">
-</p>
-
----
-
 <p align="center"><i>Always open to connecting and talking about backend, cloud and distributed systems ☕</i></p>
